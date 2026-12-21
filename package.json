@@ -16,6 +16,7 @@
   "scripts": {
     "test": "node scripts/check-css-braces.js && find tests -name \"*.js\" | xargs node --test && node --test scripts/check-project-sanity.test.js",
     "start": "npx serve -l 3000 .",
+    "test": "find tests scripts -name \"*.test.js\" -o -name \"test-*.js\" -o -name \"check-*.js\" | xargs node --test",
     "test:a11y": "pa11y http://localhost:3000"
   },
   "devDependencies": {
