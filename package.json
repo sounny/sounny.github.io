@@ -14,10 +14,9 @@
   "license": "MIT",
   "author": "Dr. Moulay Anwar Sounny-Slitine",
   "scripts": {
-    "test": "node --test $(find tests -name \"*.js\") scripts/check-privacy-h1.test.js",
+    "test": "find tests scripts -name \"*.js\" | xargs node --test",
     "start": "npx serve -l 3000 .",
-    "test:a11y": "pa11y http://localhost:3000",
-    "test": "find tests scripts -name \"*.js\" | xargs node --test"
+    "test:a11y": "pa11y http://localhost:3000"
   },
   "devDependencies": {
     "pa11y": "^10.0.0"
